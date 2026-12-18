@@ -7,6 +7,7 @@ import Services from './components/Services.jsx'
 import Method from './components/Method.jsx'
 import UseCases from './components/UseCases.jsx'
 import Faq from './components/Faq.jsx'
+import { MentionsLegales, Confidentialite } from './components/Legal.jsx'
 import Contact from './components/Contact.jsx'
 import { SITE } from './data.js'
 
@@ -30,7 +31,11 @@ export default function App() {
   return (
     <div className="w">
       <Navbar />
-      {rubrique === 'articles' ? (
+      {rubrique === 'mentions-legales' ? (
+        <main><MentionsLegales /></main>
+      ) : rubrique === 'confidentialite' ? (
+        <main><Confidentialite /></main>
+      ) : rubrique === 'articles' ? (
         <main>{slug ? <Article key={slug} slug={slug} /> : <Articles />}</main>
       ) : (
         <>
@@ -44,7 +49,10 @@ export default function App() {
           </main>
         </>
       )}
-      <footer><small>© 2026 {SITE.nom}, data intelligence pour les PME. Maquette : nom et adresse provisoires.</small></footer>
+      <footer>
+        <small>© 2026 {SITE.nom}, data intelligence pour les PME.</small>{' '}
+        <small><a href="#/mentions-legales">Mentions légales</a> · <a href="#/confidentialite">Confidentialité</a></small>
+      </footer>
     </div>
   )
 }
