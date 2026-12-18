@@ -7,6 +7,7 @@ export default function Navbar() {
       <a href="#services">Services</a>
       <a href="#methode">Méthode</a>
       <a href="#cas">Cas d'usage</a>
+      <a href="#/articles">Ressources</a>
       <a className="btn" href="#contact">Parler de mes données</a>
     </nav>
   )

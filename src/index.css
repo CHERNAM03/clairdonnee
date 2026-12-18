@@ -36,3 +36,8 @@ details{border-bottom:1px solid var(--line);padding-block:14px}summary{cursor:po
 form{display:grid;gap:14px}label{display:grid;gap:4px;font-weight:500;font-size:.9rem}
 input,select,textarea{font:inherit;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:10px;width:100%;box-sizing:border-box}
 footer{border-top:1px solid var(--line);padding-block:24px}
+.page{border-top:1px solid var(--line);justify-items:stretch;align-content:start;gap:20px}
+.page h1{font-size:clamp(2rem,5vw,3rem)}
+.card h3 a{color:inherit}
+.btn:disabled{opacity:.45;cursor:default}
+.page>a{color:var(--acc)}
