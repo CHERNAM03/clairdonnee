@@ -1,7 +1,8 @@
 import { ARTICLES } from '../articles.js'
+import { lireArticlesLocaux } from './ResourceEditor.jsx'
 
 export default function Article({ slug }) {
-  const article = ARTICLES.find((a) => a.slug === slug)
+  const article = [...lireArticlesLocaux(), ...ARTICLES].find((a) => a.slug === slug)
 
   return (
     <section className="page">
