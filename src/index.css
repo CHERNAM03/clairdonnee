@@ -31,7 +31,7 @@ section{padding-block:64px;border-top:1px solid var(--line);display:grid;gap:32p
 ul{margin:0;padding-left:18px}.tag{font:500 .8rem var(--m);color:var(--acc)}
 ol{list-style:none;padding:0;margin:0;counter-reset:s}
 ol li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding-block:16px;border-bottom:1px solid var(--line)}
-ol li::before{content:counter(s);font:500 1.3rem var(--m);color:var(--acc)}
+ol li::before{content:counter(s,decimal-leading-zero);font:500 1.3rem var(--m);color:var(--acc)}
 .method-example{margin-top:8px;padding-left:12px;border-left:3px solid var(--sig);color:var(--fg)}
 details{border-bottom:1px solid var(--line);padding-block:14px}summary{cursor:pointer;font-weight:600}details p{margin-top:8px}
 form{display:grid;gap:14px}label{display:grid;gap:4px;font-weight:500;font-size:.9rem}

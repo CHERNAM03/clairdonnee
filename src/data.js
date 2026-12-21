@@ -10,11 +10,12 @@ export const SERVICES = [
 ]
 
 export const ETAPES = [
-  ['Cadrer', 'Quelles décisions voulez-vous mieux prendre, et à quelle fréquence ?', 'Exemple : décider chaque lundi quels produits réapprovisionner pour éviter les ruptures.'],
-  ['Auditer', 'Où sont vos données, qui les saisit, sont-elles fiables ?', 'Exemple : recenser les ventes dans la caisse, les stocks dans Excel et les achats dans l’ERP.'],
-  ['Prototyper', 'Un premier tableau de bord sur vos vraies données, pour ajuster tôt.', 'Exemple : comparer les ventes prévues aux ventes réalisées et voir les écarts par produit.'],
-  ['Automatiser', 'Les données se mettent à jour sans ressaisie.', 'Exemple : actualiser chaque nuit le tableau de bord à partir de la caisse et de la comptabilité.'],
-  ['Transmettre', "Formation de l'équipe, documentation et suivi.", 'Exemple : former les responsables à lire les alertes et reprendre le reporting en autonomie.'],
+  ['Cadrer', 'J’échange avec vous pour cerner vos enjeux métier, vos questions clés et la façon dont vous pilotez votre activité aujourd’hui.', 'Exemple : définir quels produits réapprovisionner chaque semaine pour éviter les ruptures.'],
+  ['Auditer', 'J’explore vos sources de données, j’évalue leur qualité et j’identifie les opportunités ou angles morts à fort impact.', 'Exemple : réunir les ventes de la caisse, les stocks Excel et les achats de l’ERP pour détecter les écarts.'],
+  ['Modéliser', 'Je définis avec vous les bons indicateurs (KPI), la structure des données et un périmètre d’analyse clair et maîtrisé.', 'Exemple : suivre le stock disponible, la vitesse de vente et les produits sous seuil.'],
+  ['Analyser & Construire', 'Je nettoie et croise vos données, puis je conçois vos rapports ou tableaux de bord de façon itérative avec vos retours.', 'Exemple : comparer les ventes prévues aux ventes réalisées et visualiser les écarts par produit.'],
+  ['Restituer & Déployer', 'Je mets les outils en production, je vous présente des recommandations concrètes et je vous accompagne dans leur prise en main.', 'Exemple : publier un tableau de bord hebdomadaire et former les responsables à l’utiliser.'],
+  ['Piloter', 'Je reste disponible pour fiabiliser les flux, enrichir vos indicateurs et faire évoluer vos analyses au fil de vos besoins.', 'Exemple : ajuster les seuils d’alerte et ajouter les nouvelles sources au fur et à mesure de la croissance.'],
 ]
 
 export const CAS = [
