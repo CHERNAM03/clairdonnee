@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Articles from './components/Articles.jsx'
 import Article from './components/Article.jsx'
+import About from './components/About.jsx'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import Services from './components/Services.jsx'
@@ -37,6 +38,8 @@ export default function App() {
         <main><Confidentialite /></main>
       ) : rubrique === 'articles' ? (
         <main>{slug ? <Article key={slug} slug={slug} /> : <Articles />}</main>
+      ) : rubrique === 'a-propos' ? (
+        <main><About /></main>
       ) : (
         <>
           <Hero />

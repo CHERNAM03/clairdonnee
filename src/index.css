@@ -49,3 +49,7 @@ footer{border-top:1px solid var(--line);padding-block:24px}
 .todo{background:var(--sig);color:#0f1f38;padding:0 3px;border-radius:2px}
 .page h2{font-size:1.35rem;max-width:none;margin-top:12px}
 footer small a{color:inherit}
+.about-page{gap:48px}
+.about-hero{display:grid;gap:16px;padding-block:24px 8px}
+.about-hero h1{max-width:18ch}
+.about-cta{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px;display:grid;gap:16px;justify-items:start}
