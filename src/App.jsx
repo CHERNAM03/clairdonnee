@@ -52,9 +52,42 @@ export default function App() {
           </main>
         </>
       )}
-      <footer>
-        <small>© 2026 {SITE.nom}, data intelligence pour les PME.</small>{' '}
-        <small><a href="#/mentions-legales">Mentions légales</a> · <a href="#/confidentialite">Confidentialité</a></small>
+      <footer className="site-footer">
+        <div className="footer-main">
+          <div className="footer-brand">
+            <a className="logo" href="#top" aria-label={`${SITE.nom}, accueil`}>
+              <span className="logo-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span>{SITE.nom}</span>
+            </a>
+            <p>Data intelligence pour les PME : des données fiables, des indicateurs lisibles et des décisions mieux préparées.</p>
+          </div>
+          <div className="footer-column">
+            <h2>Explorer</h2>
+            <a href="#services">Services</a>
+            <a href="#methode">Méthode</a>
+            <a href="#cas">Cas d’usage</a>
+            <a href="#/a-propos">À propos</a>
+          </div>
+          <div className="footer-column">
+            <h2>Ressources</h2>
+            <a href="#/articles">Tous les articles</a>
+            <a href="#/articles">Data analyst</a>
+            <a href="#/articles">Data scientist</a>
+            <a href="#/articles">Veille technologique</a>
+          </div>
+          <div className="footer-column">
+            <h2>Nous écrire</h2>
+            <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+            <a href="#contact">Décrire votre besoin</a>
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <small>© 2026 {SITE.nom}. Tous droits réservés.</small>
+          <div className="footer-legal">
+            <a href="#/mentions-legales">Mentions légales</a>
+            <a href="#/confidentialite">Confidentialité</a>
+          </div>
+        </div>
       </footer>
     </div>
   )

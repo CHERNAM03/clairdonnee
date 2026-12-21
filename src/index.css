@@ -52,6 +52,13 @@ footer{border-top:1px solid var(--line);padding-block:24px}
 .todo{background:var(--sig);color:var(--todo-fg);padding:0 3px;border-radius:4px}
 .page h2{font-size:1.5rem;max-width:none;margin-top:12px}
 footer small a{color:inherit}
+.site-footer{padding-block:48px 24px}
+.footer-main{display:grid;grid-template-columns:minmax(260px,1.7fr) repeat(3,minmax(140px,.7fr));gap:48px;padding-bottom:40px}
+.footer-brand{display:grid;gap:16px;align-content:start}.footer-brand p{max-width:360px;color:var(--mut)}
+.footer-column{display:grid;gap:10px;align-content:start}.footer-column h2{font-family:var(--t);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;max-width:none;margin-bottom:6px}.footer-column a{color:var(--mut);text-decoration:none}.footer-column a:hover{text-decoration:underline;color:var(--fg)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:20px}.footer-legal{display:flex;gap:20px}.footer-legal a{color:var(--mut);text-decoration:none}
+@media(max-width:800px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.footer-main{grid-template-columns:1fr}.footer-brand{grid-column:auto}.footer-bottom{align-items:flex-start;flex-direction:column}}
 .about-page{gap:64px}
 .about-hero{display:grid;gap:16px;padding-block:24px 8px}
 .about-hero h1{max-width:18ch;font-size:clamp(3rem,7.5vw,5.6rem)}
