@@ -10,11 +10,11 @@ export const SERVICES = [
 ]
 
 export const ETAPES = [
-  ['Cadrer', 'Quelles décisions voulez-vous mieux prendre, et à quelle fréquence ?'],
-  ['Auditer', 'Où sont vos données, qui les saisit, sont-elles fiables ?'],
-  ['Prototyper', 'Un premier tableau de bord sur vos vraies données, pour ajuster tôt.'],
-  ['Automatiser', 'Les données se mettent à jour sans ressaisie.'],
-  ['Transmettre', "Formation de l'équipe, documentation et suivi."],
+  ['Cadrer', 'Quelles décisions voulez-vous mieux prendre, et à quelle fréquence ?', 'Exemple : décider chaque lundi quels produits réapprovisionner pour éviter les ruptures.'],
+  ['Auditer', 'Où sont vos données, qui les saisit, sont-elles fiables ?', 'Exemple : recenser les ventes dans la caisse, les stocks dans Excel et les achats dans l’ERP.'],
+  ['Prototyper', 'Un premier tableau de bord sur vos vraies données, pour ajuster tôt.', 'Exemple : comparer les ventes prévues aux ventes réalisées et voir les écarts par produit.'],
+  ['Automatiser', 'Les données se mettent à jour sans ressaisie.', 'Exemple : actualiser chaque nuit le tableau de bord à partir de la caisse et de la comptabilité.'],
+  ['Transmettre', "Formation de l'équipe, documentation et suivi.", 'Exemple : former les responsables à lire les alertes et reprendre le reporting en autonomie.'],
 ]
 
 export const CAS = [
