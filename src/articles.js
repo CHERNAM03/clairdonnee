@@ -1,6 +1,19 @@
 // Pour publier un article : ajoutez un objet en tête de liste.
 // Catégories : 'Data analyst', 'Data scientist', 'Machine learning', 'CDA'
 export const ARTICLES = [
+  { slug: 'boite-outils-data-analyst', categorie: 'Data analyst', titre: 'La boîte à outils du data analyst', resume: 'SQL, Python, Excel, Power BI et Git : quelles tâches pour chaque outil ?', texte: [
+    "SQL sert à extraire, filtrer et agréger les données au plus près de la base. Commencez par des requêtes simples, vérifiez les volumes et documentez les règles métier.",
+    "Excel convient aux analyses ponctuelles et aux petits modèles financiers. Python avec pandas permet de nettoyer des données plus volumineuses et de rendre les traitements reproductibles.",
+    "Power BI ou Tableau transforme les jeux validés en tableaux de bord interactifs. Git conserve enfin l'historique des scripts et des requêtes partagées avec l'équipe.",
+    "Ne choisissez pas tous les outils dès le départ. Associez trois briques adaptées à vos sources, à vos utilisateurs et à vos contraintes de maintenance." ] },
+  { slug: 'kpi-data-analyst', categorie: 'Data analyst', titre: 'Construire des KPI fiables', resume: 'Définir une formule, un périmètre, une fréquence et une source de vérité.', texte: [
+    "Un KPI utile doit répondre à une décision précise : quelle valeur suivre, qui la lit et quelle action elle déclenche ?",
+    "Documentez sa formule, ses exclusions, sa granularité et sa source. Par exemple, distinguez le chiffre d'affaires net des ventes brutes, des avoirs et des remboursements.",
+    "Validez chaque indicateur sur une période connue avant publication. Affichez aussi les données disponibles, la date de mise à jour et les limites de lecture." ] },
+  { slug: 'qualite-donnees-data-analyst', categorie: 'Data analyst', titre: 'Contrôler la qualité des données', resume: 'Doublons, valeurs manquantes, dates, formats et anomalies avant l’analyse.', texte: [
+    "Commencez par vérifier les clés, les types, les doublons, les valeurs manquantes et les valeurs impossibles. Un montant négatif peut être normal pour un avoir, mais pas pour une vente.",
+    "Comparez les totaux aux sources métier et traquez les écarts avec des contrôles automatisés : nombre de lignes, somme des montants, plage de dates et répartition par catégorie.",
+    "Ne corrigez pas une anomalie silencieusement. Signalez-la, identifiez son origine et fixez une règle de traitement documentée." ] },
   { slug: 'sql-avant-tout', categorie: 'Data analyst', titre: 'SQL : le premier outil à maîtriser', resume: 'Jointures, agrégations et fonctions de fenêtre pour interroger vos données.', texte: [
     "Presque toutes les données d'entreprise vivent dans des bases relationnelles. Savoir les interroger directement évite de dépendre d'exports.",
     "Les bases à connaître : SELECT, WHERE, GROUP BY, les jointures (INNER et LEFT), puis les fonctions de fenêtre comme ROW_NUMBER ou SUM() OVER pour les cumuls et les classements.",

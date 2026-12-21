@@ -20,6 +20,13 @@ export default function Articles() {
     <section className="page">
       <h1>Ressources</h1>
       <p className="mut">Les outils et les bases du data analyst, du data scientist, du machine learning et du titre CDA.</p>
+      {categorie === 'Data analyst' && (
+        <div className="card">
+          <span className="tag">Boîte à outils</span>
+          <h2>Data analyst : analyser, expliquer, décider</h2>
+          <p>Explorez SQL, Excel, Python, Power BI, Tableau et les contrôles de qualité à travers des cas applicables aux PME.</p>
+        </div>
+      )}
       <label>Rechercher un article
         <input type="search" value={recherche} onChange={(e) => { setRecherche(e.target.value); setPage(1) }} />
       </label>
@@ -45,6 +52,10 @@ export default function Articles() {
           <button type="button" className="btn alt" disabled={page === pages} onClick={() => setPage(page + 1)}>Suivant</button>
         </div>
       )}
+      <p className="mut">
+        Pour poursuivre la veille digitale :{' '}
+        <a href="https://medium.com/search?topic=articles&q=data+analyst" target="_blank" rel="noreferrer">articles Data analyst sur Medium</a>
+      </p>
     </section>
   )
 }
