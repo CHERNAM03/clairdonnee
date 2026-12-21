@@ -16,10 +16,9 @@ const PRINCIPES = [
 ]
 
 const EXPERTISES = [
-  ['Clarifier', 'Comprendre les décisions à prendre, les risques à suivre et les indicateurs qui ont réellement du sens.'],
-  ['Fiabiliser', 'Rassembler, nettoyer et contrôler les sources pour obtenir une vision unique et vérifiable.'],
-  ['Analyser', 'Croiser les données, trouver les écarts et transformer les tendances en recommandations concrètes.'],
-  ['Déployer', 'Créer des tableaux de bord utiles, automatiser les mises à jour et accompagner la prise en main.'],
+  ['Analyser', 'Comprendre les décisions à prendre, croiser les données et identifier les écarts qui ont réellement du sens.'],
+  ['Fiabiliser', 'Rassembler, nettoyer et contrôler les sources pour obtenir une vision unique, vérifiable et durable.'],
+  ['Déployer', 'Créer des tableaux de bord utiles, automatiser les mises à jour et accompagner leur prise en main.'],
 ]
 
 export default function About() {
@@ -31,16 +30,18 @@ export default function About() {
         <p className="mut">{SITE.nom} accompagne les PME qui veulent mieux piloter leur activité, fiabiliser leurs chiffres et exploiter des données éparpillées sans complexité inutile.</p>
       </div>
 
-      <div>
+      <div className="about-intro">
         <h2>On ne commence pas par le tableau de bord. On commence par comprendre.</h2>
         <p>Chaque entreprise possède ses propres habitudes, contraintes et priorités. Notre rôle est d’abord de comprendre son fonctionnement réel, puis d’identifier les données qui permettent d’améliorer les décisions.</p>
+        <p>La solution peut être un tableau de bord, une automatisation ou un entrepôt de données. La technologie vient après le problème.</p>
       </div>
 
-      <div>
+      <div className="about-principles">
+        <span className="tag">Ce que nous défendons</span>
         <h2>Résoudre mieux, pas produire plus.</h2>
-        <div className="grid">
+        <div className="about-principles-grid">
           {PRINCIPES.map((principe) => (
-            <article className="card" key={principe.titre}>
+            <article className="about-principle" key={principe.titre}>
               <h3>{principe.titre}</h3>
               <p className="mut">{principe.texte}</p>
             </article>
@@ -48,11 +49,12 @@ export default function About() {
         </div>
       </div>
 
-      <div>
-        <h2>De vos données à votre pilotage.</h2>
-        <div className="grid">
+      <div className="about-services">
+        <span className="tag">Nos expertises</span>
+        <h2>Trois façons d’améliorer votre pilotage.</h2>
+        <div className="about-services-grid">
           {EXPERTISES.map(([titre, texte]) => (
-            <article className="card" key={titre}>
+            <article className="about-service" key={titre}>
               <h3>{titre}</h3>
               <p className="mut">{texte}</p>
             </article>
@@ -61,8 +63,10 @@ export default function About() {
       </div>
 
       <div className="about-cta">
-        <h2>Une décision manque de visibilité ?</h2>
-        <p>Expliquez-nous comment vous travaillez aujourd’hui. Nous vous aiderons à identifier les données à fiabiliser et les indicateurs à construire.</p>
+        <div>
+          <h2>Une décision manque de visibilité ?</h2>
+          <p>Expliquez-nous comment vous travaillez aujourd’hui. Nous vous aiderons à identifier les données à fiabiliser et les indicateurs à construire.</p>
+        </div>
         <a className="btn" href="#contact">Parler de mes données</a>
       </div>
     </section>

@@ -49,7 +49,17 @@ footer{border-top:1px solid var(--line);padding-block:24px}
 .todo{background:var(--sig);color:#0f1f38;padding:0 3px;border-radius:2px}
 .page h2{font-size:1.35rem;max-width:none;margin-top:12px}
 footer small a{color:inherit}
-.about-page{gap:48px}
-.about-hero{display:grid;gap:16px;padding-block:24px 8px}
-.about-hero h1{max-width:18ch}
-.about-cta{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px;display:grid;gap:16px;justify-items:start}
+\.about-page{gap:64px}
+\.about-hero{display:grid;gap:16px;padding-block:24px 8px}
+\.about-hero h1{max-width:18ch;font-size:clamp(2.8rem,7vw,5.2rem)}
+\.about-hero p{max-width:680px;font-size:1.1rem}
+\.about-intro{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,.9fr);gap:48px;align-items:start;padding-block:24px}
+\.about-intro h2{max-width:14ch}
+\.about-intro p{max-width:none}
+\.about-principles,.about-services{display:grid;gap:24px;padding-block:16px}
+\.about-principles-grid,.about-services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+\.about-principle,.about-service{padding:24px 28px 8px 0;display:grid;gap:10px}
+\.about-principle+.about-principle,.about-service+.about-service{border-left:1px solid var(--line);padding-left:28px}
+\.about-cta{background:var(--fg);color:var(--bg);border:0;border-radius:0;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px}
+\.about-cta h2{max-width:none}.about-cta p{color:var(--bg);max-width:620px}.about-cta .btn{background:var(--bg);color:var(--fg)!important;border-color:var(--bg)}
+@media(max-width:720px){.about-intro{grid-template-columns:1fr;gap:24px}.about-principles-grid,.about-services-grid{grid-template-columns:1fr}.about-principle+.about-principle,.about-service+.about-service{border-left:0;border-top:1px solid var(--line);padding-left:0}.about-cta{grid-template-columns:1fr;padding:32px 24px}}
