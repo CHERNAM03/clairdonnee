@@ -23,6 +23,12 @@ export default function Contact() {
     }
   }
 
+  function ouvrirMessagerie() {
+    const objet = encodeURIComponent(`Demande de conseil - ${form.besoin}`)
+    const corps = encodeURIComponent(message)
+    window.location.href = `mailto:${SITE.email}?subject=${objet}&body=${corps}`
+  }
+
   return (
     <section id="contact">
       <h2>Quelle décision vous manque de visibilité ?</h2>
@@ -43,7 +49,10 @@ export default function Contact() {
           {message && (
             <>
               <textarea rows="7" readOnly value={message} aria-label="Message préparé" />
-              <button className="btn alt" type="button" onClick={copier}>{statut}</button>
+              <div className="row">
+                <button className="btn" type="button" onClick={ouvrirMessagerie}>Ouvrir ma messagerie</button>
+                <button className="btn alt" type="button" onClick={copier}>{statut}</button>
+              </div>
             </>
           )}
         </div>
