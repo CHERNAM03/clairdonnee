@@ -31,6 +31,9 @@ small{font-size:.78rem;color:var(--mut)}
 section{padding-block:64px;border-top:1px solid var(--line);display:grid;gap:32px;scroll-margin-top:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:24px;display:grid;gap:12px;align-content:start}
+.service-card{grid-template-rows:auto auto 1fr auto}
+.service-icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;color:var(--acc);background:var(--bg);margin-bottom:4px}
+.service-icon svg{width:24px;height:24px}
 ul{margin:0;padding-left:18px}.tag{font:500 .8rem var(--m);color:var(--acc)}
 ol{list-style:none;padding:0;margin:0;counter-reset:s}
 ol li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding-block:16px;border-bottom:1px solid var(--line)}
