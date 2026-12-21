@@ -1,9 +1,9 @@
 body{margin:0}[hidden]{display:none!important}
 /* Mise en page : thèse + tableau de bord manipulable, puis sections en grille */
-:root{--bg:#eef2f6;--card:#fff;--fg:#0f1f38;--mut:#52627a;--line:#cfd8e4;--acc:#2449d8;--on:#fff;--sig:#f0a81c;
+:root{--bg:#f4f6f5;--card:#fff;--fg:#17232d;--mut:#66727b;--line:#d8dedb;--acc:#246b68;--on:#fff;--sig:#a48758;
 --d:'Bricolage Grotesque',system-ui,sans-serif;--t:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1424;--card:#131f35;--fg:#e8eef8;--mut:#9fb0c9;--line:#283956;--acc:#7f9bff;--on:#0b1424;--sig:#ffc04d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b1424;--card:#131f35;--fg:#e8eef8;--mut:#9fb0c9;--line:#283956;--acc:#7f9bff;--on:#0b1424;--sig:#ffc04d;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a1c;--card:#1b2325;--fg:#edf1ef;--mut:#a8b2af;--line:#303b3c;--acc:#75aaa5;--on:#111718;--sig:#c1a979;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141a1c;--card:#1b2325;--fg:#edf1ef;--mut:#a8b2af;--line:#303b3c;--acc:#75aaa5;--on:#111718;--sig:#c1a979;color-scheme:dark}
 html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--t)}
 .w{max-width:1080px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
