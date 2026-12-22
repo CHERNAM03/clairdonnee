@@ -1,3 +1,4 @@
+import { Target, Scale, ShieldCheck, ChartNoAxesCombined, Database, Rocket } from 'lucide-react'
 import { SITE } from '../data.js'
 
 const PRINCIPES = [
@@ -14,6 +15,9 @@ const PRINCIPES = [
     texte: 'Nous vérifions vos sources, documentons les règles métier et mesurons l’impact avant de généraliser.',
   },
 ]
+
+const ICONES_PRINCIPES = [Target, Scale, ShieldCheck]
+const ICONES_EXPERTISES = [ChartNoAxesCombined, Database, Rocket]
 
 const EXPERTISES = [
   ['Analyser', 'Comprendre les décisions à prendre, croiser les données et identifier les écarts qui ont réellement du sens.'],
@@ -40,12 +44,16 @@ export default function About() {
         <span className="tag">Ce que nous défendons</span>
         <h2>Résoudre mieux, pas produire plus.</h2>
         <div className="about-principles-grid">
-          {PRINCIPES.map((principe) => (
+          {PRINCIPES.map((principe, index) => {
+            const Icone = ICONES_PRINCIPES[index]
+            return (
             <article className="about-principle" key={principe.titre}>
+              <span className="about-icon" aria-hidden="true"><Icone size={24} strokeWidth={1.7} /></span>
               <h3>{principe.titre}</h3>
               <p className="mut">{principe.texte}</p>
             </article>
-          ))}
+            )
+          })}
         </div>
       </div>
 
@@ -53,12 +61,16 @@ export default function About() {
         <span className="tag">Nos expertises</span>
         <h2>Trois façons d’améliorer votre pilotage.</h2>
         <div className="about-services-grid">
-          {EXPERTISES.map(([titre, texte]) => (
+          {EXPERTISES.map(([titre, texte], index) => {
+            const Icone = ICONES_EXPERTISES[index]
+            return (
             <article className="about-service" key={titre}>
+              <span className="about-icon" aria-hidden="true"><Icone size={24} strokeWidth={1.7} /></span>
               <h3>{titre}</h3>
               <p className="mut">{texte}</p>
             </article>
-          ))}
+            )
+          })}
         </div>
       </div>
 
