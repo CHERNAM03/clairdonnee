@@ -1,4 +1,5 @@
 import { URBANSTAY } from '../data.js'
+import { ArrowRight, Database, Table2 } from 'lucide-react'
 
 export default function UseCases() {
   return (
@@ -37,16 +38,49 @@ export default function UseCases() {
         </article>
 
         <article className="urbanstay-panel" id="urbanstay-modele">
-          <span className="tag">Modèle de données</span>
-          <h3>De PostgreSQL à Power BI</h3>
-          <p className="mut">{URBANSTAY.modele}</p>
-          <h4>Trois pages complémentaires</h4>
+          <div className="model-title">
+            <span className="tag">01 / Modèle de données</span>
+            <h3>Un modèle en flocon simplifié</h3>
+          </div>
+          <div className="model-legend">
+            <span><i className="fact-dot" />Table de faits</span>
+            <span><i className="dimension-dot" />Dimensions</span>
+          </div>
+          <div className="relation-list" aria-label="Relations entre les tables UrbanStay">
+            {URBANSTAY.modele.relations.map((relation) => (
+              <div className="relation-row" key={`${relation.source}-${relation.cible}`}>
+                <div className={`relation-table ${relation.source === URBANSTAY.modele.fait ? 'table-fact' : 'table-dimension'}`}>
+                  <small>{relation.source === URBANSTAY.modele.fait ? 'Fait' : 'Dimension'}</small>
+                  <b>{relation.source}</b>
+                </div>
+                <div className="relation-link">
+                  <span>{relation.cardinalite}</span>
+                  <ArrowRight size={17} aria-hidden="true" />
+                  <code>{relation.cle}</code>
+                </div>
+                <div className={`relation-table ${relation.cible === URBANSTAY.modele.fait ? 'table-fact' : 'table-dimension'}`}>
+                  <small>{relation.cible === URBANSTAY.modele.fait ? 'Fait' : 'Dimension'}</small>
+                  <b>{relation.cible}</b>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="model-note">{URBANSTAY.modele.note}</p>
+          <h4 className="subsection-title">02 / Stack technique</h4>
+          <div className="stack-grid" aria-label="Outils et rôles dans le projet">
+            {URBANSTAY.outils.map((outil, index) => (
+              <article className={`stack-tool stack-${outil.type}`} key={outil.nom}>
+                <span className="stack-step">0{index + 1}</span>
+                {index === 0 ? <Database size={20} aria-hidden="true" /> : <Table2 size={20} aria-hidden="true" />}
+                <b>{outil.nom}</b>
+                <small>{outil.role}</small>
+              </article>
+            ))}
+          </div>
+          <h4 className="subsection-title">03 / Rapport Power BI</h4>
           <ul className="dashboard-pages">
             {URBANSTAY.tableauDeBord.map((page, index) => <li key={page}><span>0{index + 1}</span>{page}</li>)}
           </ul>
-          <div className="tool-tags" aria-label="Outils utilisés">
-            {URBANSTAY.outils.map((outil) => <span key={outil}>{outil}</span>)}
-          </div>
         </article>
       </div>
 

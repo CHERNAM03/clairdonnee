@@ -49,9 +49,24 @@ export const URBANSTAY = {
     { nom: 'Suites', valeur: 10, detail: 'Environ 17 % des réservations' },
     { nom: 'Ensemble', valeur: 10, detail: 'Valeur approximative du rapport' },
   ],
-  modele: 'PostgreSQL relié à Power BI : réservations comme table de faits, reliée aux clients et aux chambres ; les chambres sont rattachées aux hôtels.',
+  modele: {
+    fait: 'Réservations',
+    dimensions: ['Clients', 'Chambres', 'Hôtels'],
+    relations: [
+      { source: 'Hôtels', cible: 'Chambres', cle: 'id_hotel', cardinalite: '1 → N' },
+      { source: 'Chambres', cible: 'Réservations', cle: 'id_chambre', cardinalite: '1 → N' },
+      { source: 'Clients', cible: 'Réservations', cle: 'id_client', cardinalite: '1 → N' },
+    ],
+    note: 'La relation entre les hôtels et les réservations passe par les chambres.',
+  },
   tableauDeBord: ['Vue synthétique des KPI et du chiffre d’affaires mensuel', 'Analyse temporelle des réservations', 'Comparaisons par canal, segment client et type de chambre'],
-  outils: ['PostgreSQL', 'DBeaver', 'Power Query', 'DAX', 'Power BI'],
+  outils: [
+    { nom: 'PostgreSQL', role: 'Base de données', type: 'source' },
+    { nom: 'DBeaver', role: 'Exploration SQL', type: 'exploration' },
+    { nom: 'Power Query', role: 'Préparation', type: 'preparation' },
+    { nom: 'DAX', role: 'Mesures KPI', type: 'mesure' },
+    { nom: 'Power BI', role: 'Modèle & visualisation', type: 'visualisation' },
+  ],
   qualiteDonnees: 'Huit valeurs de montant_total étaient manquantes. Elles ont été laissées non renseignées plutôt qu’imputées, afin de ne pas fausser les indicateurs financiers.',
   recommandations: [
     'Analyser les annulations par canal, période, segment et type de chambre pour cibler les actions.',
