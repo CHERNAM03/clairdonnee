@@ -10,7 +10,16 @@ export default function UseCases() {
         <p className="mut">{URBANSTAY.introduction}</p>
       </header>
 
-      <p className="case-result-note"><b>Lecture des résultats :</b> {URBANSTAY.noteResultats}</p>
+      <div className="case-result-note" role="note" aria-label="Résultats du rapport UrbanStay" tabIndex="0">
+        <p className="sr-only">Lecture des résultats : {URBANSTAY.messagesResultats.join(' ')}</p>
+        <div className="case-result-track" aria-hidden="true">
+          {[0, 1].map((copie) => (
+            <div className="case-result-group" key={copie}>
+              {URBANSTAY.messagesResultats.map((message) => <span className="case-result-item" key={message}>{message}</span>)}
+            </div>
+          ))}
+        </div>
+      </div>
 
       <div className="urbanstay-kpis">
         {URBANSTAY.indicateurs.map((indicateur) => (

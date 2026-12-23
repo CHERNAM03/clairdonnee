@@ -37,6 +37,14 @@ export const URBANSTAY = {
   introduction: 'Projet d’analyse décisionnelle réalisé à partir d’une base PostgreSQL. L’objectif : structurer des données de réservations pour suivre les indicateurs financiers et opérationnels et éclairer les décisions.',
   statut: 'Projet de démonstration : UrbanStay ne désigne pas une mission client. Les chiffres présentés décrivent le jeu de données analysé et ne constituent pas des gains mesurés après déploiement.',
   noteResultats: 'Ces chiffres décrivent les données analysées dans le rapport. Celui-ci ne mesure pas de gains obtenus après le déploiement du tableau de bord.',
+  messagesResultats: [
+    'Taux d’annulation global : environ 10 %.',
+    'Les chambres Confort présentent le taux le plus faible : 8,46 %.',
+    'Le segment loisirs représente environ 60 % du chiffre d’affaires.',
+    'Booking et le site web concentrent plus de 68 % des réservations.',
+    'En janvier, les réservations sont proches de mai, mais le chiffre d’affaires est inférieur.',
+    'Projet de démonstration : aucun gain après déploiement n’est mesuré dans le rapport.',
+  ],
   indicateurs: [
     { valeur: '≈ 10 %', libelle: 'Taux d’annulation global', detail: 'Ordre de grandeur rapporté dans l’analyse.' },
     { valeur: '≈ 60 %', libelle: 'Chiffre d’affaires du segment loisirs', detail: 'Ce segment représente aussi environ 62 % des réservations.' },
