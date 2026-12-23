@@ -1,4 +1,5 @@
-import { ChartNoAxesCombined, Code2, Cloud } from 'lucide-react'
+import { useState } from 'react'
+import { ArrowLeft, ArrowRight, ChartNoAxesCombined, Code2, Cloud } from 'lucide-react'
 
 const PARCOURS = [
   {
@@ -22,6 +23,12 @@ const PARCOURS = [
 ]
 
 export default function Training() {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const parcours = PARCOURS[activeIndex]
+  const Icone = parcours.icone
+  const precedent = () => setActiveIndex((index) => (index - 1 + PARCOURS.length) % PARCOURS.length)
+  const suivant = () => setActiveIndex((index) => (index + 1) % PARCOURS.length)
+
   return (
     <section id="formations" className="training-section">
       <div className="training-heading">
@@ -29,17 +36,29 @@ export default function Training() {
         <h2>Faites évoluer vos compétences data, sur vos cas réels.</h2>
         <p className="mut">Des ateliers adaptés à votre niveau, vos outils et vos objectifs : apprendre une pratique, débloquer un projet ou gagner en autonomie.</p>
       </div>
-      <div className="training-grid">
-        {PARCOURS.map(({ titre, description, outils, icone: Icone }) => (
-          <article className="training-card" key={titre}>
-            <Icone className="training-icon" size={26} strokeWidth={1.7} aria-hidden="true" />
-            <h3>{titre}</h3>
-            <p className="mut">{description}</p>
-            <div className="training-tools" aria-label={`Outils et thèmes : ${outils.join(', ')}`}>
-              {outils.map((outil) => <span key={outil}>{outil}</span>)}
-            </div>
-          </article>
-        ))}
+      <div className="training-carousel" aria-label="Parcours de formation" aria-roledescription="carrousel">
+        <article className="training-card" aria-live="polite" aria-roledescription="diapositive" aria-label={`Parcours ${activeIndex + 1} sur ${PARCOURS.length}`}>
+          <div className="training-slide-heading">
+            <span className="training-count">0{activeIndex + 1} / 0{PARCOURS.length}</span>
+            <Icone className="training-icon" size={30} strokeWidth={1.6} aria-hidden="true" />
+          </div>
+          <h3>{parcours.titre}</h3>
+          <p className="mut">{parcours.description}</p>
+          <div className="training-tools" aria-label={`Outils et thèmes : ${parcours.outils.join(', ')}`}>
+            {parcours.outils.map((outil) => <span key={outil}>{outil}</span>)}
+          </div>
+        </article>
+        <div className="training-controls">
+          <div className="training-dots" aria-label="Choisir un parcours">
+            {PARCOURS.map((item, index) => (
+              <button key={item.titre} type="button" className={index === activeIndex ? 'training-dot is-active' : 'training-dot'} aria-label={`Afficher le parcours ${index + 1} : ${item.titre}`} aria-current={index === activeIndex ? 'true' : undefined} onClick={() => setActiveIndex(index)} />
+            ))}
+          </div>
+          <div className="training-arrows">
+            <button type="button" className="training-arrow" aria-label="Parcours précédent" onClick={precedent}><ArrowLeft size={20} /></button>
+            <button type="button" className="training-arrow" aria-label="Parcours suivant" onClick={suivant}><ArrowRight size={20} /></button>
+          </div>
+        </div>
       </div>
       <div className="training-cta">
         <p>Un objectif ou un outil précis en tête ? Décrivons ensemble le parcours adapté.</p>
