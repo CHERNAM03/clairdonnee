@@ -35,7 +35,7 @@ export const ETAPES = [
 export const URBANSTAY = {
   titre: 'UrbanStay : piloter une chaîne hôtelière depuis un tableau de bord',
   introduction: 'Projet d’analyse décisionnelle réalisé à partir d’une base PostgreSQL. L’objectif : structurer des données de réservations pour suivre les indicateurs financiers et opérationnels et éclairer les décisions.',
-  statut: 'S’agit-il d’une mission client ou d’un projet de démonstration ? Vérifier également l’autorisation d’utiliser le nom UrbanStay.',
+  statut: 'Projet de démonstration : UrbanStay ne désigne pas une mission client. Les chiffres présentés décrivent le jeu de données analysé et ne constituent pas des gains mesurés après déploiement.',
   noteResultats: 'Ces chiffres décrivent les données analysées dans le rapport. Celui-ci ne mesure pas de gains obtenus après le déploiement du tableau de bord.',
   indicateurs: [
     { valeur: '≈ 10 %', libelle: 'Taux d’annulation global', detail: 'Ordre de grandeur rapporté dans l’analyse.' },
