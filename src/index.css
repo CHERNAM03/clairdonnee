@@ -72,7 +72,18 @@ section{padding-block:64px;border-top:1px solid var(--line);display:grid;gap:32p
 .data-quality-note{display:grid;gap:10px;padding:20px 24px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--card)}.data-quality-note p{color:var(--mut)}
 .case-validation{padding:12px 16px;background:color-mix(in srgb,var(--sig) 18%,var(--card));border:1px solid var(--sig);border-radius:var(--r-ctl);font-size:.88rem}
 .urbanstay-cta{justify-self:start}
+.training-section{gap:28px}
+.training-heading{display:grid;gap:12px;max-width:760px}
+.training-heading h2{max-width:22ch}
+.training-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.training-card{display:grid;align-content:start;justify-items:start;gap:14px;min-width:0;padding:24px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--card)}
+.training-icon{color:var(--acc)}
+.training-card h3{font:600 1.15rem var(--t)}
+.training-tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.training-tools span{padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:var(--fg);font-size:.77rem}
+.training-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
 @media(max-width:800px){.urbanstay-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.urbanstay-analysis,.urbanstay-recommendations{grid-template-columns:1fr}}
+@media(max-width:760px){.training-grid{grid-template-columns:1fr}.training-cta{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.urbanstay-kpis{grid-template-columns:1fr}.urbanstay-panel{padding:18px}.cancellation-label{font-size:.82rem}.relation-row{grid-template-columns:minmax(0,.85fr) minmax(88px,1fr) minmax(0,.85fr);gap:5px}.relation-table{padding:8px 6px}.relation-table b{font-size:.8rem}.relation-link{gap:2px 3px;font-size:.63rem}.relation-link svg{width:14px;height:14px}.stack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 ul{margin:0;padding-left:18px}.tag{font:500 .8rem var(--m);color:var(--acc)}
 ol{list-style:none;padding:0;margin:0;counter-reset:s}

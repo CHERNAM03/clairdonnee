@@ -17,6 +17,7 @@ export default function Navbar() {
       </button>
       <div className="nav-links" id="navigation-principale">
         <a href="#services" onClick={fermer}>Services</a>
+        <a href="#formations" onClick={fermer}>Formations</a>
         <a href="#methode" onClick={fermer}>Méthode</a>
         <a href="#cas" onClick={fermer}>Cas d’usage</a>
         <a href="#/articles" onClick={fermer}>Ressources</a>

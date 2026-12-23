@@ -5,6 +5,7 @@ import About from './components/About.jsx'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import Services from './components/Services.jsx'
+import Training from './components/Training.jsx'
 import ProofBand from './components/ProofBand.jsx'
 import Method from './components/Method.jsx'
 import UseCases from './components/UseCases.jsx'
@@ -49,6 +50,7 @@ export default function App() {
           <ProofBand />
           <main>
             <Services />
+            <Training />
             <Method />
             <UseCases />
             <SocialProof />
@@ -70,6 +72,7 @@ export default function App() {
           <div className="footer-column">
             <h2>Explorer</h2>
             <a href="#services">Services</a>
+            <a href="#formations">Formations</a>
             <a href="#methode">Méthode</a>
             <a href="#cas">Cas d’usage</a>
             <a href="#/a-propos">À propos</a>

@@ -31,8 +31,8 @@ export default function Contact() {
 
   return (
     <section id="contact">
-      <h2>Quelle décision vous manque de visibilité ?</h2>
-      <p className="mut contact-intro">Présentez votre besoin et vos outils actuels. Nous pourrons cadrer ensemble les prochaines étapes et vérifier les accès nécessaires.</p>
+      <h2>Quel est votre projet ou votre objectif de formation ?</h2>
+      <p className="mut contact-intro">Décrivez votre besoin, vos objectifs ou les outils que vous souhaitez approfondir. Nous pourrons définir ensemble le bon accompagnement.</p>
       <div className="grid">
         <form onSubmit={envoyer}>
           <label>Nom <input name="nom" value={form.nom} onChange={change} required maxLength="100" autoComplete="name" /></label>

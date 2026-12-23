@@ -100,4 +100,4 @@ export const FAQ = [
   ['Quel est le budget ?', reponseBudget],
 ]
 
-export const BESOINS = ['Rassembler mes données', 'Créer un tableau de bord', 'Prévoir ventes ou stocks', 'Je ne sais pas encore']
+export const BESOINS = ['Rassembler mes données', 'Créer un tableau de bord', 'Prévoir ventes ou stocks', 'Formation et montée en compétences', 'Je ne sais pas encore']
