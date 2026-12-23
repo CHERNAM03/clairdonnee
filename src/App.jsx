@@ -27,7 +27,7 @@ export default function App() {
 
   // Après un changement de vue, se placer en haut ou sur la section demandée
   useEffect(() => {
-    if (hash.startsWith('#/') || !hash) window.scrollTo({ top: 0, behavior: 'instant' })
+    if (hash.startsWith('#/') || !hash || hash === '#top') window.scrollTo({ top: 0, behavior: 'instant' })
     else document.getElementById(hash.slice(1))?.scrollIntoView()
   }, [hash])
 
