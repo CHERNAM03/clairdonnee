@@ -1,19 +1,70 @@
-import { CAS } from '../data.js'
+import { URBANSTAY } from '../data.js'
 
 export default function UseCases() {
   return (
-    <section id="cas">
-      <h2>Des cas d'usage concrets</h2>
-      <p className="mut">Ces scénarios illustrent notre approche. Ils ne décrivent pas des clients existants.</p>
-      <div className="grid">
-        {CAS.map((c) => (
-          <article className="card" key={c.titre}>
-            <span className="tag">{c.secteur}</span>
-            <h3>{c.titre}</h3>
-            <p className="mut">{c.texte}</p>
+    <section id="cas" className="urbanstay-case">
+      <header className="urbanstay-heading">
+        <span className="tag">Étude de pilotage hôtelier</span>
+        <h2>{URBANSTAY.titre}</h2>
+        <p className="mut">{URBANSTAY.introduction}</p>
+      </header>
+
+      <p className="case-result-note"><b>Lecture des résultats :</b> {URBANSTAY.noteResultats}</p>
+
+      <div className="urbanstay-kpis">
+        {URBANSTAY.indicateurs.map((indicateur) => (
+          <article className="urbanstay-kpi" key={indicateur.libelle}>
+            <strong>{indicateur.valeur}</strong>
+            <h3>{indicateur.libelle}</h3>
+            <p className="mut">{indicateur.detail}</p>
           </article>
         ))}
       </div>
+
+      <div className="urbanstay-analysis">
+        <article className="urbanstay-panel" id="urbanstay-indicateurs">
+          <span className="tag">Indicateur détaillé</span>
+          <h3>Taux d’annulation selon le périmètre</h3>
+          <div className="cancellation-chart" role="img" aria-label="Taux d’annulation : Confort 8,46 %, canal en ligne 8,73 %, Suites 10 %, ensemble environ 10 %">
+            {URBANSTAY.annulations.map((item) => (
+              <div className="cancellation-row" key={item.nom}>
+                <div className="cancellation-label"><span>{item.nom}</span><b>{item.valeur.toLocaleString('fr-FR')} %</b></div>
+                <div className="cancellation-track"><span style={{ width: `${Math.min(item.valeur / 12 * 100, 100)}%` }} /></div>
+                <small>{item.detail}</small>
+              </div>
+            ))}
+          </div>
+        </article>
+
+        <article className="urbanstay-panel" id="urbanstay-modele">
+          <span className="tag">Modèle de données</span>
+          <h3>De PostgreSQL à Power BI</h3>
+          <p className="mut">{URBANSTAY.modele}</p>
+          <h4>Trois pages complémentaires</h4>
+          <ul className="dashboard-pages">
+            {URBANSTAY.tableauDeBord.map((page, index) => <li key={page}><span>0{index + 1}</span>{page}</li>)}
+          </ul>
+          <div className="tool-tags" aria-label="Outils utilisés">
+            {URBANSTAY.outils.map((outil) => <span key={outil}>{outil}</span>)}
+          </div>
+        </article>
+      </div>
+
+      <div className="urbanstay-recommendations" id="urbanstay-actions">
+        <div>
+          <span className="tag">Pistes d’action issues de l’analyse</span>
+          <h3>Des indicateurs aux décisions</h3>
+        </div>
+        <ul>{URBANSTAY.recommandations.map((item) => <li key={item}>{item}</li>)}</ul>
+      </div>
+
+      <aside className="data-quality-note">
+        <h3>Fiabilité des données</h3>
+        <p>{URBANSTAY.qualiteDonnees}</p>
+      </aside>
+
+      <p className="case-validation"><b>À confirmer avant publication :</b> {URBANSTAY.statut}</p>
+      <a className="btn urbanstay-cta" href="#contact">Demander le rapport complet</a>
     </section>
   )
 }

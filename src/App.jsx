@@ -5,8 +5,11 @@ import About from './components/About.jsx'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import Services from './components/Services.jsx'
+import ProofBand from './components/ProofBand.jsx'
 import Method from './components/Method.jsx'
 import UseCases from './components/UseCases.jsx'
+import DataTrust from './components/DataTrust.jsx'
+import SocialProof from './components/SocialProof.jsx'
 import Faq from './components/Faq.jsx'
 import { MentionsLegales, Confidentialite } from './components/Legal.jsx'
 import Contact from './components/Contact.jsx'
@@ -43,10 +46,13 @@ export default function App() {
       ) : (
         <>
           <Hero />
+          <ProofBand />
           <main>
             <Services />
             <Method />
             <UseCases />
+            <SocialProof />
+            <DataTrust />
             <Faq />
             <Contact />
           </main>

@@ -15,7 +15,8 @@ export default function Services() {
             <span className="service-icon" aria-hidden="true"><Icone size={24} strokeWidth={1.7} /></span>
             <h3>{s.titre}</h3>
             <p className="mut">{s.texte}</p>
-            <ul>{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            <ul className="service-list">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            <a className="service-example-link" href={`#${s.exemple}`}>Voir un exemple <span aria-hidden="true">→</span></a>
           </article>
           )
         })}
